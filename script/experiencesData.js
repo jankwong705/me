@@ -1,24 +1,24 @@
 // Experience data. Each entry is rendered by the shared <info-card> component.
 export const experiences = [
     {
-        title: "AI/LLM Engineer",
-        employer: "QualiFly",
+        title: "Junior Data Scientist",
+        employer: "ThinkCol Transform Limited",
         location: "Remote",
-        time: "April 2026 - Present",
+        time: "Sep 2026 – Dec 2026",
         items: [
-            "Built text-type-specific prompts and a shared guardrail for QWriter’s LLM writing tutor, routing 6 text types and 4 languages through a title-based type detector so feedback and scoring match each text type",
-            "Built a generate → self-check → repair loop for quiz generation, using structured JSON output, schema validation and prompt versioning to clear stale cached quizzes",
-            "Prototyped a low-temperature LLM grader for Cambridge young-learner writing exams that checks answers against the accepted answers and the official wordlist, choosing it over an embedding-similarity approach"
+            "Developed multi-step LLM agents in Dify for a text-based psychological counseling service, combining LLM calls with Python nodes for parsing, validation and scoring",
+            "Conducted error analysis on missed high-severity cases and redesigned the prompt with explicit decision criteria, improving detection on held-out conversations",
+            "Built a Python evaluation harness with stratified splits, resumable batch replay and per-class regression gating, and used it to benchmark GEPA prompt optimization against hand-tuned prompts",
+            "Engineered stateless handling of long conversations with rolling summaries, delta-only JSON outputs, quote verification and rule-based fallbacks"
         ]
     },
     {
         title: "Graduate Teaching Assistant",
         employer: "UC San Diego",
         location: "La Jolla, CA",
-        time: "April 2026 - Present",
+        time: "Apr 2026 – Dec 2026",
         items: [
-            "Leads weekly discussion sections for Intro to Research and Neurobiology of Cognition, mentoring sections of ~80 students through empirical study design, statistical validation, and core neuroscience concepts",
-            "Designs weekly review slides and multiple-choice practice questions aligned with lecture content, holds weekly office hours, and gives students concrete feedback on assessments to help them grasp difficult ideas and improve their work"
+            "Led weekly discussion sections of ~80 students for Intro to Research and Neurobiology of Cognition, designing review slides and practice questions, holding office hours and giving feedback on assessments"
         ]
     },
     {
@@ -37,10 +37,11 @@ export const experiences = [
         employer: "UC San Diego LASR Lab",
         employerLink: "https://quote.ucsd.edu/lasr/",
         location: "La Jolla, CA",
-        time: "Jan 2024 - December 2024",
+        time: "Jan 2024 – Dec 2024",
         items: [
-            "Co-authored a paper (accepted for publication in JASA) benchmarking OpenAI Whisper against 75 human transcribers on 300 English sentences from 20 diverse accented speakers",
-            "Automated WER computation with Python scripts, discovering that humans significantly outperform models on isolated words, suggesting potential limitations in models’ training data or acoustic context requirements"
+            "Co-authored a paper (accepted for publication in JASA) benchmarking OpenAI Whisper against 75 human transcribers on 300 English sentences from 20 US- and Spanish-accented speakers",
+            "Built a Python scoring pipeline for target-word error rate (WER) across Whisper model sizes, comparing in-sentence audio with isolated-word segments excised from the same recordings",
+            "Found that humans outperform Whisper on isolated words, suggesting that ASR models need more varied training data, including short utterances, to generalize across speakers and contexts"
         ]
     },
     {

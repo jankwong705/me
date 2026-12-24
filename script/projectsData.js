@@ -7,7 +7,15 @@ export const projects = [
         items: [
             "Pretrained a 98M-parameter decoder-only transformer (GQA, SwiGLU, RoPE) in PyTorch on a single shared, interruptible GPU, achieving ~41 perplexity on a 5M-token web-text validation set",
             "Built a streaming data pipeline over FineWeb, SlimPajama, DCLM, and RedPajama-V2 with on-the-fly hash deduplication and token packing, never materializing the corpus on disk",
-            "Applied knowledge distillation from GPT-Neo-2.7B, reducing perplexity from 70 to 42 by combining teacher-imitation and ground-truth losses"
+            "Cut perplexity from 70 to 42 by distilling from GPT-Neo-2.7B with teacher-imitation and ground-truth losses"
+        ]
+    },
+    {
+        title: "Text-to-SQL Schema Linking with Small LMs",
+        time: "May 2026 – Jun 2026",
+        items: [
+            "Fine-tuned Qwen2.5-1.5B with LoRA to select the SQL tables and columns a question needs, raising leaderboard score from 0.13 (zero-shot) to 0.60 with an 8-config sweep and paraphrase-augmented training data",
+            "Built foreign-key-aware schema pruning for databases with up to ~2,000 columns, keeping prompts under 1,200 tokens and finishing 101 queries in ~110 seconds"
         ]
     },
     {
@@ -15,19 +23,17 @@ export const projects = [
         time: "Apr 2026 – May 2026",
         link: "https://drive.google.com/file/d/1sqAwc_U2t2sslrv0bvfI2BGcOAEQSCZP/view?usp=sharing",
         items: [
-            "Built a single-turn Q&A Retrieval-Augmented Generation system over a technical OSS documentation corpus, enforcing a strict 2,000-token per-query context budget",
-            "Conducted a systematic sweep of 8+ configurations (varying chunk size, embedding model, retrieval strategy, and reranker settings) to optimize retrieval and generation quality",
+            "Built a single-turn Q&A RAG system over technical OSS documentation under a 2,000-token context budget, sweeping 8+ configurations of chunk size, embedding model, retrieval strategy and reranker",
             "Achieved 0.93 Correctness and 1.00 Faithfulness by implementing parent-document retrieval with BM25/vector hybrid search, a BGE cross-encoder reranker, and a dual-citation few-shot prompting strategy"
         ]
     },
     {
         title: "Security Analysis of Apple Intelligence",
-        time: "Oct 2025 - Dec 2025",
+        time: "Oct 2025 – Dec 2025",
         link: "https://drive.google.com/file/d/11rkXLmg64RDYaL7tZD3tpFTOID81ykX4/view?usp=sharing",
         items: [
-            "Reverse-engineered macOS binaries using Ghidra to map information flow between user input, generative AI models, and local storage",
-            "Identified a privacy vulnerability where the system persisted unencrypted sensitive personal information to local directories, bypassing the ephemeral-only privacy policy",
-            "Developed a Python forensic script to simulate TCC (Transparency, Consent, and Control) inheritance attacks, successfully exfiltrating sensitive user data from sandboxed environments"
+            "Reverse-engineered macOS binaries in Ghidra to trace data flow between user input, generative models and local storage, finding unencrypted personal data persisted against the ephemeral-only privacy policy",
+            "Wrote a Python forensic script simulating TCC (Transparency, Consent, and Control) inheritance attacks to exfiltrate user data from sandboxes"
         ]
     },
     {
