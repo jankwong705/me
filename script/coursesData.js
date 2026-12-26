@@ -20,6 +20,8 @@ export const courses = [
     { code: "CSE 251B", title: "Deep Learning" },
     { code: "CSE 251U", title: "Unsupervised Learning" },
     { code: "CSE 256", title: "Statistical NLP" },
+    { code: "CSE 258", title: "Recommender Systems and Web Mining" },
+    { code: "CSE 291I", title: "Targeted Advertising and How the Web Tracks You" },
     { code: "COGS 108", title: "Data Science in Practice" },
     { code: "LIGN 165", title: "Computational Linguistics" }
 ];
